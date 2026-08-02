@@ -1,0 +1,5 @@
+{
+  "name": "Niksen Bar POS",
+  "description": "A modern Point of Sale system for Niksen Bar, featuring menu management, order tracking, receipt generation, and daily sales reports.",
+  "requestFramePermissions": ["geolocation"]
+}
